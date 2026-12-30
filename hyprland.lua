@@ -67,3 +67,7 @@ require("devices")
 require("animations")
 -- For Noctalia Color templates
 require("noctalia")
+
+-- >>> HYPRLAND VISUAL EDITOR (HVE) <<<
+pcall(function() dofile(os.getenv("HOME") .. "/.cache/noctalia/HVE/overlay.lua") end)
+-- <<< HYPRLAND VISUAL EDITOR (HVE) <<<
