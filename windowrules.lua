@@ -38,14 +38,10 @@ hl.window_rule({
 	max_size = { 1, 1 },
 	opacity = 0.0,
 })
+
 hl.layer_rule({
-	match = { namespace = "quickshell:bar" },
-	blur = true,
-	ignore_alpha = 0.2,
-	blur_popups = true,
-})
-hl.layer_rule({
-	match = { namespace = "quickshell:dock" },
+	name = "orma",
+	match = { namespace = "^orma-(bar|dock|launcher)$" },
 	blur = true,
 	ignore_alpha = 0.2,
 	blur_popups = true,
