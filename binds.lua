@@ -1,3 +1,8 @@
+-- Variables
+Terminal = "ghostty"
+-- FileManager = "ghostty -e yazi"
+FileManager = "luciole"
+Browser = "flatpak run app.zen_browser.zen"
 -- local ipc = "qs -c noctalia-shell ipc call "
 local ipc = "noctalia msg "
 

@@ -1,9 +1,3 @@
--- Variables
-Terminal = "ghostty"
--- FileManager = "ghostty -e yazi"
-FileManager = "nautilus"
-Browser = "flatpak run app.zen_browser.zen"
-
 -- Autostart
 hl.on("hyprland.start", function()
 	hl.exec_cmd("dbus-update-activation-environment --systemd --all")
